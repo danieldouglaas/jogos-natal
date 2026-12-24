@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogos de Natal em Família — Bingo &amp; Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" id="btnHome" class="topbar-brand" title="Voltar ao Menu Inicial">
+          <span class="brand-icon" aria-hidden="true">🎄</span>
+          <span class="brand-text">Jogos de Natal em Família</span>
+        </button>
+      </div>
+      <nav class="topbar-actions" aria-label="Controles principais">
+        <button type="button" id="btnNavMenu" class="btn-top" hidden>🏠 Menu</button>
+        <button type="button" id="btnToggleSound" class="btn-top" aria-pressed="true">🔊 Sons: Ligado</button>
+        <button type="button" id="btnToggleVoice" class="btn-top" aria-pressed="true">🗣️ Voz: Ligada</button>
+        <button type="button" id="btnFullscreen" class="btn-top">⛶ Tela Cheia</button>
+      </nav>
+    </header>
+
+    <main id="viewRoot" class="view-root" aria-live="polite"></main>
+  </div>
+
+  <!-- Área exclusiva para impressão de cartelas (A4) -->
+  <div id="print-area" aria-hidden="true"></div>
+
+  <script src="audio.js"></script>
+  <script src="confetti.js"></script>
+  <script src="roster.js"></script>
+  <script src="questions.js"></script>
+  <script src="words.js"></script>
+  <script src="bingo.js"></script>
+  <script src="quiz.js"></script>
+  <script src="adivinhe.js"></script>
+  <script src="mimica.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

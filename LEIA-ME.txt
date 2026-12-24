@@ -1,0 +1,122 @@
+========================================================
+   JOGOS DE NATAL EM FAMÍLIA — BINGO & QUIZ (OFFLINE)
+========================================================
+
+Este aplicativo foi feito para rodar direto no seu computador
+ligado à TV, sem precisar de internet, instalação ou cadastro.
+
+--------------------------------------------------------
+1. COMO ABRIR O JOGO
+--------------------------------------------------------
+- Dê um duplo clique no arquivo "index.html".
+- Ele abrirá automaticamente no seu navegador (Chrome, Edge, etc.).
+- Clique em "Tela Cheia" no canto superior direito para
+  aproveitar melhor a tela da TV.
+- Dica: Se atualizar a página sem querer, o jogo em andamento
+  é salvo automaticamente no navegador.
+
+--------------------------------------------------------
+2. COMO JOGAR COM PARENTES REMOTOS (CHAMADA DE VÍDEO)
+--------------------------------------------------------
+- Entre na chamada de vídeo (Google Meet, Zoom ou Teams) pelo
+  computador ligado à TV.
+- Clique em "Compartilhar tela" e escolha a janela do navegador
+  com os Jogos de Natal.
+- Todos na sala veem na TV, e quem está longe vê a mesma tela
+  pela chamada!
+
+--------------------------------------------------------
+3. BINGO CLÁSSICO (1 a 75 — B-I-N-G-O)
+--------------------------------------------------------
+- Antes de começar, clique em "Cartelas":
+  * Escolha o "Código do Lote" (padrão: NATAL26).
+  * Defina a quantidade de cartelas (1 a 40).
+  * Se quiser, digite o nome de cada participante (um por linha)
+    para sair identificado na cartela (#01, #02...).
+  * Para quem está PRESENCIAL: clique em "Imprimir Cartelas (PDF / A4)".
+    Saem 2 cartelas grandes por página A4, fáceis de ler e marcar
+    com caneta ou feijão.
+  * Para quem está REMOTO:
+    - "Baixar PNG": imagem pronta para mandar no WhatsApp.
+    - "Interativa (.html)": arquivinho leve para o parente abrir no
+      celular ou computador e marcar os números tocando na tela!
+- Escolha o objetivo da rodada:
+  * Linha, Coluna ou Diagonal
+  * Cartela Cheia
+  * Quatro Cantos + Centro
+- Quando alguém disser "BINGO!", clique em "Conferir Cartela",
+  digite o número da cartela (#01, #02...) e a TV confere na hora!
+
+--------------------------------------------------------
+4. QUIZ DE CONHECIMENTO GERAL — ESTILO PERGUNTADOS
+--------------------------------------------------------
+- Banco com 210 perguntas verificadas (30 em cada um dos 7 temas)
+  + opção de adicionar perguntas personalizadas da família!
+- Cadastre os jogadores ou duplas indicando quem é:
+  * Presencial (casa) — responde em voz alta na sala, sem celular.
+  * Remoto (computador) — responde pela chamada ou chat.
+- Defina quantas rodadas deseja jogar (ex.: 3, 5, 8, 10).
+- Em cada turno:
+  1. O jogador da vez escolhe o tema da pergunta na TV — ou clica
+     em "Tema Surpresa (Girar Roleta!)" para sortear um tema.
+  2. Leia a pergunta na TV (ou clique em "Ler Pergunta" para voz).
+  3. Selecione a alternativa dita pelo jogador (A, B, C ou D).
+  4. Clique em "Confirmar Resposta" para revelar e pontuar.
+  * Se quiser, use "Trocar Pergunta" (mesmo tema) ou "Trocar Tema".
+- Ao final de todas as rodadas, aparece o Pódio do Campeão!
+  Se houver empate no 1º lugar, use o botão "Rodada de Desempate
+  (Morte Súbita)".
+
+--------------------------------------------------------
+5. ADIVINHE A PALAVRA (FORCA DE NATAL)
+--------------------------------------------------------
+- Banco com 96 palavras e frases curtas em 6 temas
+  + opção de cadastrar palavras personalizadas da família!
+- Em cada turno, o jogador fala uma letra (ou chuta a palavra):
+  * Letra certa: +1 ponto por ocorrência e continua jogando.
+  * Chutar a palavra inteira certo: +3 pontos de bônus!
+  * Letra ou chute errado: perde 1 estrela e passa a vez.
+- Os acentos (Á, Ã, Ç, É...) são revelados automaticamente.
+- Ao final das palavras configuradas, aparece o Pódio 1º, 2º e 3º!
+
+--------------------------------------------------------
+6. MÍMICA EM DUPLA (CARTINHAS IMPRESSAS)
+--------------------------------------------------------
+- Funciona com 1 tela só na TV, sem ninguém ficar de fora!
+- Clique em "Abrir Cartinhas / Imprimir / Remoto":
+  * Para quem está PRESENCIAL: imprima em A4 (6 cartinhas por
+    página com linha pontilhada para recortar). Cada cartinha
+    tem 4 opções: Objeto, Profissão, Ação e Lugar.
+  * Para quem está REMOTO: clique em "Copiar Próxima Cartinha"
+    e cole no WhatsApp ou chat privado (não aparece na TV!).
+- Na TV fica apenas o cronômetro gigante, a categoria escolhida
+  (opcional) e o placar ao vivo das duplas.
+- Dica: jogue em 2 rodadas para cada integrante fazer mímica!
+
+--------------------------------------------------------
+7. ATALHOS ÚTEIS DE TECLADO
+--------------------------------------------------------
+No Bingo:
+- Barra de Espaço: sortear próximo número
+- Esc: fechar janelas abertas
+
+No Quiz (escolha do tema):
+- Teclas 1 a 8: escolher tema pelo número do cartão
+- Barra de Espaço: girar a roleta "Tema Surpresa"
+
+No Quiz (pergunta):
+- Teclas A, B, C, D (ou 1, 2, 3, 4): selecionar alternativa
+- Enter: confirmar resposta
+- Enter ou Barra de Espaço (após revelar): próximo jogador
+
+No Adivinhe a Palavra:
+- Teclas A a Z: chutar uma letra direto pelo teclado
+- Esc: fechar a janela de chute da palavra inteira
+- Enter ou Espaço (ao terminar a palavra): próxima palavra
+
+Na Mímica em Dupla:
+- Barra de Espaço: iniciar / pausar o cronômetro
+- Enter: marcar +1 ponto (Acertou!)
+- Esc: fechar a janela de cartinhas
+
+Boas festas e ótima diversão em família!
