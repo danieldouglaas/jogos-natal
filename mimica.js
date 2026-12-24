@@ -461,8 +461,7 @@
         var c = selected[i + k];
         html += '<div class="print-mimica-card pm-card-sm">';
         html += '  <div class="pm-header">';
-        html += '    <span class="pm-kicker">Mímica em Dupla • Natal</span>';
-        html += '    <span class="pm-num">#' + pad2(c.id) + '</span>';
+        html += '    <span class="pm-kicker">Mímica • Natal</span>';
         html += '  </div>';
         html += '  <div class="pm-sub">Faça as 4 opções no tempo limite! (1 pt cada)</div>';
         html += '  <div class="pm-rows">';
@@ -471,7 +470,6 @@
         html += '    <div class="pm-row pm-aca"><span class="pm-label">🤸 AÇÃO</span><strong>' + escapeHtml(c.acao) + '</strong></div>';
         html += '    <div class="pm-row pm-lug"><span class="pm-label">📍 LUGAR</span><strong>' + escapeHtml(c.lugar) + '</strong></div>';
         html += '  </div>';
-        html += '  <div class="pm-foot">Empate em pontos? Avança quem acertou em menos tempo!</div>';
         html += '</div>';
       }
       html += '</div></div>';
@@ -490,7 +488,7 @@
     saveState();
 
     var text = [
-      '🎭 MÍMICA EM DUPLA — Cartinha #' + pad2(c.id),
+      '🎭 MÍMICA • Natal',
       'Faça as 4 opções no tempo limite (1 ponto cada, não conte para ninguém!):',
       '• Objeto: ' + c.objeto,
       '• Profissão: ' + c.profissao,
